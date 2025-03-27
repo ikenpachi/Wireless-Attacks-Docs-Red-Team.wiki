@@ -25,6 +25,8 @@ Wi-Fi (**Wireless Fidelity**) is a wireless communication technology based on th
 - **Evil Twin attacks** – Creating fake access points.
 - **Deauthentication attacks** – Forcing devices to disconnect.
 
+---
+---
 
 # 🛠 Pentesting Stages in Wi-Fi Networks  
 
