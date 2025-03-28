@@ -10,16 +10,16 @@ Wireless networks are essential for modern communication, but they also represen
 
 Before diving into attacks, it's essential to understand the fundamentals of wireless networks.
 
-### 🔹 **What is a Wi-Fi network?**
+###  **What is a Wi-Fi network?**
 Wi-Fi (**Wireless Fidelity**) is a wireless communication technology based on the **IEEE 802.11** standard. It operates on different frequencies (**2.4GHz, 5GHz, and 6GHz**) and can be secured using protocols such as **WEP, WPA, WPA2, and WPA3**.
 
-### 🔹 **Key elements of a Wi-Fi network**
+###  **Key elements of a Wi-Fi network**
 - **SSID (Service Set Identifier)** – The name of the Wi-Fi network.
 - **BSSID (Basic Service Set Identifier)** – The MAC address of the access point (AP).
 - **Monitor Mode** – Allows you to capture Wi-Fi packets without connecting to a network.
 - **Handshakes** – The authentication process in WPA/WPA2 networks.
 
-### 🔹 **Main vulnerabilities**
+###  **Main vulnerabilities**
 - **Open networks** – Unencrypted traffic.
 - **WPA2 password cracking** – Exploiting captured handshakes.
 - **Evil Twin attacks** – Creating fake access points.
@@ -50,11 +50,6 @@ This phase involves identifying nearby Wi-Fi networks, collecting security proto
 - **Client enumeration** – Identify devices connected to access points.  
 - **Identifying weak configurations** – Open networks, WEP encryption, weak WPA passwords, etc.  
 
-### 🔹 Example Tools  
-- `airodump-ng` – Passive scanning of wireless networks.  
-- `Kismet` – Wireless packet sniffing and device detection.  
-- `Bettercap` – Advanced wireless reconnaissance.  
-
 ---
 
 ## 3. Authentication Attacks  
@@ -66,10 +61,6 @@ Focuses on breaking or bypassing Wi-Fi authentication mechanisms such as **WEP, 
 - **Evil Twin attacks** – Deploying rogue access points to capture credentials.  
 - **Deauthentication attacks** – Disconnecting clients to force reconnection.  
 
-### 🔹 Example Tools  
-- `aircrack-ng` – Cracking WPA/WPA2 passwords.  
-- `hcxdumptool` – Capturing PMKIDs for offline cracking.  
-- `hostapd-wpe` – Rogue AP setup for credential harvesting.  
 
 ---
 
@@ -81,10 +72,6 @@ Once inside the Wi-Fi network, a pentester can perform **network exploitation** 
 - **Lateral movement** – Scanning for vulnerable devices within the network.  
 - **Privilege escalation** – Gaining further control over internal systems.  
 
-### 🔹 Example Tools  
-- `ettercap` – MitM attacks and packet manipulation.  
-- `Wireshark` – Packet capture and analysis.  
-- `Responder` – Credential theft from misconfigured networks.  
 
 ---
 
